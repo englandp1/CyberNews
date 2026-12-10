@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberNews | Cybersecurity News</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+
+        <h1>Cyber<span>News</span></h1>
+
+        <!-- Navigation -->
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Latest News</a>
+            <a href="#">Categories</a>
+            <a href="#">About</a>
+        </nav>
+
+        <!-- Search Box -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search cybersecurity news..."
+            >
+
+            <button onclick="searchNews()">Search</button>
+            <button onclick="clearSearch()">Clear Search</button>
+
+        </div>
+
+        <!-- Dark/Light Mode Button -->
+        <button id="themeToggle" onclick="toggleTheme()">
+            Toggle Dark/Light Mode
+        </button>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Live Date and Time -->
+        <div class="live-clock">
+            <p>Current Date and Time:</p>
+            <h3 id="clock">Loading...</h3>
+        </div>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <h2>Stay Ahead of Cyber Threats</h2>
+
+            <p>
+                Your daily source for cybersecurity news and updates.
+            </p>
+
+        </section>
+
+
+        <!-- Featured News -->
+        <section class="featured">
+
+            <h2>Featured Cybersecurity News</h2>
+
+            <article class="news-card" data-category="threats">
+
+                <h3>Ransomware Attacks Target Healthcare Networks</h3>
+
+                <p class="article-info">
+                    December 10, 2026 | Source: CyberNews | Category: Threats
+                </p>
+
+                <!-- Cybersecurity Image Slideshow -->
+                <section class="slideshow">
+
+                    <div class="slide active">
+
+                        <img
+                            src="images/cybersecurity-1.jpg"
+                            alt="Cybersecurity protection"
+                        >
+
+                        <p>
+                            Protecting healthcare networks from cyber threats
+                        </p>
+
+                    </div>
+
+                    <div class="slide">
+
+                        <img
+                            src="images/cybersecurity-2.jpg"
+                            alt="Computer server infrastructure"
+                        >
+
+                        <p>
+                            Keeping critical systems secure
+                        </p>
+
+                    </div>
+
+                    <div class="slide">
+
+                        <img
+                            src="images/cybersecurity-3.jpg"
+                            alt="Digital security technology"
+                        >
+
+                        <p>
+                            Building stronger digital defences
+                        </p>
+
+                    </div>
+
+                    <!-- Slideshow Controls -->
+                    <div class="slide-controls">
+
+                        <button onclick="changeSlide(-1)">
+                            Previous
+                        </button>
+
+                        <button onclick="changeSlide(1)">
+                            Next
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <p>
+                    Cybersecurity researchers warn about increasing
+                    ransomware threats against healthcare organisations.
+                </p>
+
+                <a href="articles/ransomware.html">
+                    Read Full Story &rarr;
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- Trending News Section -->
+        <section class="trending">
+
+            <h2>Trending Cybersecurity News</h2>
+
+            <article class="news-card">
+
+                <h3>1. Ransomware Threats on the Rise</h3>
+
+                <p>
+                    Cybersecurity experts warn organisations to strengthen
+                    their protection against ransomware attacks.
+                </p>
+
+                <span class="trending-label">Trending</span>
+
+            </article>
+
+            <article class="news-card">
+
+                <h3>2. Major Data Breach Concerns</h3>
+
+                <p>
+                    Organisations are reviewing their security practices
+                    following growing concerns about data breaches.
+                </p>
+
+                <span class="trending-label">Trending</span>
+
+            </article>
+
+        </section>
+
+
+        <!-- News Category Filter -->
+        <section class="categories">
+
+            <h2>Filter News by Category</h2>
+
+            <select id="categoryFilter" onchange="filterCategory()">
+
+                <option value="all">All Categories</option>
+                <option value="threats">Threats</option>
+                <option value="breaches">Data Breaches</option>
+                <option value="vulnerabilities">Vulnerabilities</option>
+
+            </select>
+
+        </section>
+
+
+        <!-- Latest News -->
+        <section class="latest">
+
+            <h2>Latest Cybersecurity News</h2>
+
+            <article class="news-card" data-category="breaches">
+
+                <h3>New Data Breach Discovered</h3>
+
+                <p>
+                    Security researchers investigate a major data breach.
+                </p>
+
+                <a href="#">
+                    Read More &rarr;
+                </a>
+
+            </article>
+
+            <article class="news-card" data-category="vulnerabilities">
+
+                <h3>Critical Software Vulnerability Found</h3>
+
+                <p>
+                    A newly discovered vulnerability raises security concerns.
+                </p>
+
+                <a href="#">
+                    Read More &rarr;
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- Website Footer -->
+    <footer>
+
+        <p>&copy; 2026 CyberNews. All rights reserved.</p>
+
+        <p>Stay informed. Stay protected.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
